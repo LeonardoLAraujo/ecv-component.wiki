@@ -11,6 +11,7 @@ Here you’ll find everything you need to:
 
 ---
 **GitHub Repository:** [ECV Component](https://leonardolaraujo.github.io/ecv-component/)
+
 **NPM:** [NPM](https://www.npmjs.com/package/ecv-component)
 
 # 🚀 Getting Started with ECV Component
