@@ -10,16 +10,8 @@ Here you’ll find everything you need to:
 - Contribute to its growth.
 
 ---
-
-## 🚀 Quick Links
-- [Getting Started](./Getting-Started)
-- [Available Components](./Components)
-- [Development Guide](./Development-Guide)
-- [Contributing](./Contributing)
-- [FAQ](./FAQ)
-
----
-**GitHub Repository:** [ECV Component](https://github.com/seu-usuario/ecv-component)
+**GitHub Repository:** [ECV Component](https://leonardolaraujo.github.io/ecv-component/)
+**NPM:** [NPM](https://www.npmjs.com/package/ecv-component)
 
 # 🚀 Getting Started with ECV Component
 
